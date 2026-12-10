@@ -1,0 +1,389 @@
+
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f9f9f9;
+    color: #222;
+    min-height: 100vh;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    background: #ffffff;
+    height: 70px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    background: #ff0000;
+    color: white;
+    width: 38px;
+    height: 27px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #ff0000;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    text-align: center;
+    padding: 75px 15px 45px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: #202020;
+}
+
+.hero p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* =========================
+   URL INPUT BOX
+========================= */
+
+.download-box {
+    max-width: 750px;
+    margin: 35px auto 0;
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    text-align: left;
+}
+
+.download-box label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.url-input {
+    display: flex;
+    gap: 10px;
+}
+
+.url-input input {
+    flex: 1;
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.url-input input:focus {
+    border-color: #ff0000;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+#analyzeBtn {
+    background: #ff0000;
+    color: white;
+    padding: 0 25px;
+    font-size: 15px;
+}
+
+#analyzeBtn:hover {
+    background: #cc0000;
+    transform: translateY(-2px);
+}
+
+.input-help {
+    font-size: 12px;
+    color: #888;
+    margin-top: 12px;
+}
+
+/* =========================
+   VIDEO PREVIEW
+========================= */
+
+.preview-section {
+    margin: 35px 0;
+}
+
+.preview-section h2,
+.downloads-section h2,
+.about-section h2 {
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.video-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.thumbnail {
+    width: 40%;
+    min-height: 230px;
+    background: #202020;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-align: center;
+    padding: 20px;
+}
+
+.thumbnail span {
+    color: #ff0000;
+    font-size: 55px;
+}
+
+.thumbnail p {
+    color: #ccc;
+    font-size: 13px;
+}
+
+.video-information {
+    flex: 1;
+    padding: 30px;
+}
+
+.video-information h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.video-information > p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   DOWNLOAD OPTIONS
+========================= */
+
+.download-options {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.download-options label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.download-options select {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    background: white;
+}
+
+#downloadBtn {
+    background: #ff0000;
+    color: white;
+    padding: 13px 20px;
+    font-size: 14px;
+}
+
+#downloadBtn:hover:not(:disabled) {
+    background: #cc0000;
+    transform: translateY(-2px);
+}
+
+#downloadBtn:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+/* =========================
+   DOWNLOAD HISTORY
+========================= */
+
+.downloads-section {
+    margin: 55px 0;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.history-list {
+    padding: 20px;
+    background: #f7f7f7;
+    border-radius: 8px;
+    color: #777;
+}
+
+#clearHistoryBtn {
+    background: #333;
+    color: white;
+    padding: 11px 20px;
+    margin-top: 18px;
+}
+
+#clearHistoryBtn:hover {
+    background: #555;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 55px;
+    line-height: 1.7;
+}
+
+.about-section p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #202020;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 700px) {
+
+    .header {
+        height: auto;
+        padding: 18px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    .hero {
+        padding-top: 50px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .url-input {
+        flex-direction: column;
+    }
+
+    #analyzeBtn {
+        padding: 15px;
+    }
+
+    .video-card {
+        flex-direction: column;
+    }
+
+    .thumbnail {
+        width: 100%;
+        min-height: 200px;
+    }
+
+    .video-information {
+        padding: 22px;
+    }
+
+    .download-options {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .download-options select,
+    #downloadBtn {
+        width: 100%;
+    }
+}
