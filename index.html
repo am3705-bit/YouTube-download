@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Downloader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">▶</span>
+            <span>YouTube Downloader</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#downloads">Downloads</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="home">
+
+        <section class="hero">
+            <h1>Video Downloader</h1>
+            <p>Save videos you own or have permission to download.</p>
+
+            <div class="download-box">
+
+                <label for="videoURL">Video URL</label>
+
+                <div class="url-input">
+                    <input
+                        type="url"
+                        id="videoURL"
+                        placeholder="Paste a direct video file URL here..."
+                    >
+
+                    <button id="analyzeBtn">
+                        Analyze
+                    </button>
+                </div>
+
+                <p class="input-help">
+                    Supported files: MP4, WebM and other browser-compatible formats.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- VIDEO PREVIEW -->
+        <section class="preview-section">
+
+            <h2>Video Preview</h2>
+
+            <div class="video-card">
+
+                <div class="thumbnail" id="thumbnail">
+                    <span>▶</span>
+                    <p>Your video preview will appear here.</p>
+                </div>
+
+                <div class="video-information">
+                    <h3 id="videoTitle">No video selected</h3>
+                    <p id="videoStatus">Waiting for a video URL...</p>
+
+                    <div class="download-options">
+
+                        <label for="format">Format</label>
+
+                        <select id="format">
+                            <option value="original">Original format</option>
+                            <option value="mp4">MP4 (when compatible)</option>
+                        </select>
+
+                        <button id="downloadBtn" disabled>
+                            Download Video
+                        </button>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DOWNLOAD HISTORY -->
+        <section class="downloads-section" id="downloads">
+
+            <h2>Download History</h2>
+
+            <div id="downloadHistory" class="history-list">
+                <p>No downloads yet.</p>
+            </div>
+
+            <button id="clearHistoryBtn">
+                Clear History
+            </button>
+
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about-section" id="about">
+
+            <h2>About This Downloader</h2>
+
+            <p>
+                This is a browser-based video downloader designed
+                for direct video files that you own or are authorized
+                to download.
+            </p>
+
+            <p>
+                YouTube videos must be downloaded through
+                YouTube-authorized features.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>YouTube Downloader | Built with HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
